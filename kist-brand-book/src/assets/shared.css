@@ -1,0 +1,488 @@
+/* ==========================================================================
+   Kist Lingerie Shared Design Tokens
+   Colors + Typography + Spacing
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------------------
+   * Font Families
+   * -------------------------------------------------------------------------- */
+
+  --font-logo: "Quentin", "Brush Script MT", "Segoe Script", cursive;
+  --font-display: "Cormorant Garamond", Garamond, Georgia, serif;
+  --font-body: "Belleza", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-ui: "Satoshi", "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* --------------------------------------------------------------------------
+   * Font Weights
+   * -------------------------------------------------------------------------- */
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* --------------------------------------------------------------------------
+   * Font Sizes
+   * -------------------------------------------------------------------------- */
+
+  --font-size-xs1: 0.6875rem; /* 11px */
+  --font-size-xs2: 0.75rem;   /* 12px */
+  --font-size-s1: 0.875rem;   /* 14px */
+  --font-size-s2: 1rem;       /* 16px */
+  --font-size-s3: 1.125rem;   /* 18px */
+  --font-size-m1: 1.25rem;    /* 20px */
+  --font-size-m2: 1.5rem;     /* 24px */
+  --font-size-m3: 1.75rem;    /* 28px */
+  --font-size-l1: 2rem;       /* 32px */
+  --font-size-l2: 2.5rem;     /* 40px */
+  --font-size-l3: 3rem;       /* 48px */
+  --font-size-xl1: 3.5rem;    /* 56px */
+  --font-size-xl2: 4rem;      /* 64px */
+  --font-size-xl3: 4.5rem;    /* 72px */
+  --font-size-hero: 5.5rem;   /* 88px */
+  --font-size-logo: 6rem;     /* 96px */
+
+  /* --------------------------------------------------------------------------
+   * Semantic Font Sizes
+   * -------------------------------------------------------------------------- */
+
+  --text-caption: var(--font-size-xs2);
+  --text-label: 0.8125rem; /* 13px */
+  --text-body-small: var(--font-size-s1);
+  --text-body: var(--font-size-s2);
+  --text-body-large: var(--font-size-s3);
+  --text-button: 0.8125rem; /* 13px */
+  --text-nav: 0.8125rem;    /* 13px */
+  --text-card-title: 1.875rem; /* 30px */
+  --text-h4: var(--font-size-l1);
+  --text-h3: var(--font-size-l2);
+  --text-h2: var(--font-size-xl1);
+  --text-h1: var(--font-size-xl3);
+  --text-hero: var(--font-size-hero);
+  --text-logo: var(--font-size-logo);
+  --text-script-accent: var(--font-size-m3);
+
+  /* --------------------------------------------------------------------------
+   * Line Heights
+   * -------------------------------------------------------------------------- */
+
+  --line-height-none: 1;
+  --line-height-tight: 1.05;
+  --line-height-snug: 1.15;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.65;
+
+  --line-height-caption: 1.4;
+  --line-height-body: 1.65;
+  --line-height-heading: 1.05;
+  --line-height-display: 0.98;
+
+  /* --------------------------------------------------------------------------
+   * Letter Spacing
+   * -------------------------------------------------------------------------- */
+
+  --letter-spacing-tight: -0.03em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.04em;
+  --letter-spacing-wider: 0.08em;
+  --letter-spacing-widest: 0.12em;
+
+  /* --------------------------------------------------------------------------
+   * Primitive Brand Colors
+   * -------------------------------------------------------------------------- */
+
+  --kist-obsidian: #050505;
+  --kist-near-black: #0b0a0a;
+  --kist-deep-plum: #220817;
+  --kist-black-cherry: #3a0712;
+  --kist-velvet-merlot: #65111f;
+  --kist-lipstick-seal: #8e1b2a;
+  --kist-bare-blush: #b9827a;
+  --kist-smoke-veil: #a79d9a;
+  --kist-champagne-ink: #e8d6c0;
+  --kist-powdered-bone: #f2e7da;
+
+  /* --------------------------------------------------------------------------
+   * Primitive Status Colors
+   * -------------------------------------------------------------------------- */
+
+  --kist-ritual-sage: #10251c;
+  --kist-soft-laurel: #bfd8c2;
+
+  --kist-candle-amber: #2d1a08;
+  --kist-molten-honey: #d9a75f;
+
+  --kist-lipstick-blush: #e28a98;
+
+  --kist-midnight-blue: #111c2b;
+  --kist-moonlit-blue: #b8c7e6;
+
+  /* --------------------------------------------------------------------------
+   * Semantic Background Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-background-page: var(--kist-obsidian);
+  --color-background-section: var(--kist-deep-plum);
+  --color-background-card: var(--kist-near-black);
+  --color-background-card-hover: var(--kist-black-cherry);
+  --color-background-light: var(--kist-powdered-bone);
+
+  /* --------------------------------------------------------------------------
+   * Semantic Surface Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-surface-nav: rgba(5, 5, 5, 0.75);
+  --color-surface-modal: var(--kist-deep-plum);
+  --color-surface-input: var(--kist-near-black);
+  --color-surface-inverse: var(--kist-champagne-ink);
+
+  /* --------------------------------------------------------------------------
+   * Semantic Text Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-text-primary: var(--kist-champagne-ink);
+  --color-text-secondary: var(--kist-smoke-veil);
+  --color-text-muted: var(--kist-bare-blush);
+  --color-text-inverse: var(--kist-obsidian);
+  --color-text-accent: var(--kist-bare-blush);
+  --color-text-brand: var(--kist-champagne-ink);
+
+  /* --------------------------------------------------------------------------
+   * Semantic Button Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-button-primary-background: var(--kist-black-cherry);
+  --color-button-primary-background-hover: var(--kist-velvet-merlot);
+  --color-button-primary-text: var(--kist-champagne-ink);
+
+  --color-button-secondary-background: transparent;
+  --color-button-secondary-border: rgba(232, 214, 192, 0.7);
+  --color-button-secondary-text: var(--kist-champagne-ink);
+
+  --color-button-ghost-text: var(--kist-champagne-ink);
+
+  --color-button-disabled-background: rgba(167, 157, 154, 0.2);
+  --color-button-disabled-text: rgba(167, 157, 154, 0.55);
+
+  /* --------------------------------------------------------------------------
+   * Semantic Border Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-border-default: rgba(232, 214, 192, 0.16);
+  --color-border-subtle: rgba(167, 157, 154, 0.12);
+  --color-border-strong: rgba(232, 214, 192, 0.45);
+  --color-border-accent: var(--kist-bare-blush);
+
+  /* --------------------------------------------------------------------------
+   * Semantic Icon Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-icon-default: var(--kist-champagne-ink);
+  --color-icon-muted: var(--kist-smoke-veil);
+  --color-icon-accent: var(--kist-lipstick-seal);
+
+  /* --------------------------------------------------------------------------
+   * Brand Accent Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-accent-kiss: var(--kist-lipstick-seal);
+  --color-accent-soft: var(--kist-bare-blush);
+  --color-accent-editorial: var(--kist-velvet-merlot);
+  --color-accent-glow: rgba(101, 17, 31, 0.35);
+
+  /* --------------------------------------------------------------------------
+   * Status Semantic Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-success-background: var(--kist-ritual-sage);
+  --color-success-text: var(--kist-soft-laurel);
+  --color-success-icon: var(--kist-soft-laurel);
+  --color-success-border: #2f6b4f;
+
+  --color-warning-background: var(--kist-candle-amber);
+  --color-warning-text: var(--kist-molten-honey);
+  --color-warning-icon: var(--kist-molten-honey);
+  --color-warning-border: #8a5a1f;
+
+  --color-error-background: var(--kist-black-cherry);
+  --color-error-text: var(--kist-lipstick-blush);
+  --color-error-icon: var(--kist-lipstick-blush);
+  --color-error-border: var(--kist-lipstick-seal);
+
+  --color-info-background: var(--kist-midnight-blue);
+  --color-info-text: var(--kist-moonlit-blue);
+  --color-info-icon: var(--kist-moonlit-blue);
+  --color-info-border: #405b86;
+
+  /* --------------------------------------------------------------------------
+   * Overlay + Shadow Colors
+   * -------------------------------------------------------------------------- */
+
+  --color-overlay-scrim: rgba(0, 0, 0, 0.7);
+  --color-overlay-image-top: rgba(5, 5, 5, 0.85);
+  --color-overlay-image-bottom: rgba(5, 5, 5, 0);
+  --color-shadow-card: rgba(0, 0, 0, 0.7);
+
+  /* --------------------------------------------------------------------------
+   * Focus
+   * -------------------------------------------------------------------------- */
+
+  --color-focus-ring: var(--kist-bare-blush);
+
+  /* --------------------------------------------------------------------------
+   * Spacing Scale
+   * -------------------------------------------------------------------------- */
+
+  --space-0: 0;
+  --space-2xs: 0.25rem; /* 4px */
+  --space-xs: 0.5rem;   /* 8px */
+  --space-sm: 0.75rem;  /* 12px */
+  --space-md: 1rem;     /* 16px */
+  --space-lg: 1.5rem;   /* 24px */
+  --space-xl: 2rem;     /* 32px */
+  --space-2xl: 3rem;    /* 48px */
+  --space-3xl: 4rem;    /* 64px */
+  --space-4xl: 6rem;    /* 96px */
+  --space-5xl: 8rem;    /* 128px */
+
+  /* --------------------------------------------------------------------------
+   * Layout Spacing
+   * -------------------------------------------------------------------------- */
+
+  --layout-page-padding-mobile: var(--space-md);
+  --layout-page-padding-tablet: var(--space-xl);
+  --layout-page-padding-desktop: var(--space-4xl);
+
+  --layout-section-padding-sm: var(--space-3xl);
+  --layout-section-padding-md: var(--space-4xl);
+  --layout-section-padding-lg: var(--space-5xl);
+
+  --layout-container-max: 80rem;    /* 1280px */
+  --layout-container-narrow: 56rem; /* 896px */
+
+  /* --------------------------------------------------------------------------
+   * Radius
+   * -------------------------------------------------------------------------- */
+
+  --radius-xs: 0.375rem; /* 6px */
+  --radius-sm: 0.5rem;   /* 8px */
+  --radius-md: 0.75rem;  /* 12px */
+  --radius-lg: 1rem;     /* 16px */
+  --radius-xl: 1.5rem;   /* 24px */
+  --radius-2xl: 2rem;    /* 32px */
+  --radius-full: 999px;
+
+  /* --------------------------------------------------------------------------
+   * Shadows
+   * -------------------------------------------------------------------------- */
+
+  --shadow-card: 0 18px 48px -16px var(--color-shadow-card);
+  --shadow-soft-glow: 0 0 80px rgba(101, 17, 31, 0.35);
+  --shadow-nav: 0 12px 40px rgba(0, 0, 0, 0.35);
+
+  /* --------------------------------------------------------------------------
+   * Motion
+   * -------------------------------------------------------------------------- */
+
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 420ms;
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   Optional Base Styles
+   These are safe starter styles. Remove if your framework handles reset/base.
+   ========================================================================== */
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background-page);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--line-height-body);
+}
+
+/* ==========================================================================
+   Typography Utility Classes
+   ========================================================================== */
+
+.kist-logo {
+  font-family: var(--font-logo);
+  font-size: var(--text-logo);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-none);
+  color: var(--color-text-brand);
+}
+
+.kist-script-accent, .script-accent {
+  font-family: var(--font-logo);
+  font-size: var(--text-script-accent);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-snug);
+  color: var(--color-text-accent);
+}
+
+.kist-display-hero, .hero {
+  font-family: var(--font-display);
+  font-size: var(--text-hero);
+  font-weight: var(--font-weight-light);
+  line-height: var(--line-height-display);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--color-text-primary);
+}
+
+.kist-h1, h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-heading);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.kist-h2, h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-heading);
+}
+
+.kist-h3, h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-snug);
+}
+
+.kist-body, p {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+}
+
+.kist-body-large {
+  font-family: var(--font-body);
+  font-size: var(--text-body-large);
+  line-height: var(--line-height-relaxed);
+}
+
+.kist-caption,
+.kist-label {
+  font-family: var(--font-ui);
+  font-size: var(--text-label);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-caption);
+  letter-spacing: var(--letter-spacing-wider);
+  text-transform: uppercase;
+}
+
+/* ==========================================================================
+   Layout Utility Classes
+   ========================================================================== */
+
+.kist-container {
+  width: min(100% - calc(var(--layout-page-padding-mobile) * 2), var(--layout-container-max));
+  margin-inline: auto;
+}
+
+.kist-container-narrow {
+  width: min(100% - calc(var(--layout-page-padding-mobile) * 2), var(--layout-container-narrow));
+  margin-inline: auto;
+}
+
+.kist-section {
+  padding-block: var(--layout-section-padding-md);
+}
+
+/* ==========================================================================
+   Button Starter Classes
+   ========================================================================== */
+
+.kist-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  padding: var(--space-md) var(--space-xl);
+  font-family: var(--font-ui);
+  font-size: var(--text-button);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-widest);
+  line-height: var(--line-height-none);
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--duration-base) var(--ease-soft),
+    border-color var(--duration-base) var(--ease-soft),
+    color var(--duration-base) var(--ease-soft),
+    transform var(--duration-base) var(--ease-soft);
+}
+
+.kist-button:hover {
+  transform: translateY(-1px);
+}
+
+.kist-button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 4px;
+}
+
+.kist-button-primary {
+  background: var(--color-button-primary-background);
+  color: var(--color-button-primary-text);
+}
+
+.kist-button-primary:hover {
+  background: var(--color-button-primary-background-hover);
+}
+
+.kist-button-secondary {
+  background: var(--color-button-secondary-background);
+  border-color: var(--color-button-secondary-border);
+  color: var(--color-button-secondary-text);
+}
+
+.kist-button-ghost {
+  background: transparent;
+  color: var(--color-button-ghost-text);
+  padding-inline: 0;
+}
+
+/* ==========================================================================
+   Responsive Adjustments
+   ========================================================================== */
+
+@media (min-width: 768px) {
+  .kist-container,
+  .kist-container-narrow {
+    width: min(100% - calc(var(--layout-page-padding-tablet) * 2), var(--layout-container-max));
+  }
+}
+
+@media (min-width: 1024px) {
+  .kist-container,
+  .kist-container-narrow {
+    width: min(100% - calc(var(--layout-page-padding-desktop) * 2), var(--layout-container-max));
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --text-hero: 3.25rem; /* 52px */
+    --text-h1: 3rem;      /* 48px */
+    --text-h2: 2.5rem;    /* 40px */
+    --text-logo: 4.5rem;  /* 72px */
+  }
+}

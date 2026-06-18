@@ -1,0 +1,99 @@
+import {Meta, Typeset} from '@storybook/addon-docs/blocks'
+
+<Meta title="Typography" />
+
+export const typography = {
+  type: {
+    logo: '"Quentin", "Brush Script MT", cursive',
+    display: '"Cormorant Garamond", Garamond, Georgia, serif',
+    body: '"DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif',
+    ui: ' "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif',
+  },
+  weight: {
+    light: '300',
+    regular: '400',
+    medium: '500',
+    semibold: '600',
+    bold: '700',
+  },
+  size: {
+    caption: 12,
+    label: 13,
+    bodySmall: 14,
+    body: 16,
+    bodyLarge: 18,
+    button: 13,
+    nav: 13,
+    cardTitle: 30,
+    h4: 32,
+    h3: 40,
+    h2: 56,
+    h1: 72,
+    hero: 88,
+    logo: 96,
+    scriptAccent: 28,
+  },
+};
+
+export const SampleText = 'The quick brown fox jumps over the lazy dog. 1234567890';
+
+# Typography 
+
+## Cormorant Garamond
+
+Headings, Display Text, Editorial Accents
+
+**Weights:** 400
+
+<Typeset 
+fontSizes={[
+    Number(typography.size.hero),
+    Number(typography.size.h1),
+    Number(typography.size.h2),
+    Number(typography.size.h3),
+    Number(typography.size.h4),
+    Number(typography.size.cardTitle),
+]}
+fontWeight={typography.weight.regular}
+sampleText={SampleText}
+fontFamily={typography.type.display}
+/>
+
+## DM Sans 
+
+Body Text 
+
+<Typeset
+ fontSizes={[
+    Number(typography.size.bodyLarge),
+    Number(typography.size.body),
+    Number(typography.size.bodySmall),
+ ]}
+ fontWeight={typography.weight.light}
+ fontFamily={typography.type.body}
+ />
+
+ ## Quentin 
+
+ Logo, Script Accents
+
+ <Typeset
+  fontSizes={[
+    Number(typography.size.hero),
+    Number(typography.size.logo),
+    Number(typography.size.scriptAccent)
+  ]}
+
+  fontWeight={typography.weight.regular}
+  fontFamily={typography.type.logo}
+  />
+
+  ## Manrope 
+    UI Text, Buttons, Labels
+
+    <Typeset fontSizes={[
+        Number(typography.size.button),
+        Number(typography.size.label),
+        Number(typography.size.caption),
+        Number(typography.size.nav)
+    ]} />

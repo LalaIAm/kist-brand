@@ -1,0 +1,101 @@
+import {Meta} from '@storybook/addon-docs/blocks';
+
+export const personality = [
+  { trait: "Commanding", desc: "Takes up space. Never shrinks." },
+  { trait: "Sensual", desc: "Warm and intentional. Never cheap." },
+  { trait: "Refined", desc: "Luxury without sterility." },
+  { trait: "Fearless", desc: "Direct eye contact energy." },
+  { trait: "Timeless", desc: "Not trend-chasing. Built to last decades." },
+  { trait: "Feminine as Power", desc: "Softness is strength here." },
+];
+
+export const PersonalityCard = ({trait, desc}) => (
+    <div className='card'>
+        <div className='card-title'>{trait}</div>
+        <div className='card-body'>{desc}</div>
+    </div>
+)
+
+<Meta title="Introduction" />
+
+
+
+
+# Kist Brand Book
+
+## Brand Essence 
+
+Kist is not soft. It is not apologetic. It is the brand for women who dress for themselves — who find power in desire, and desire in power. The visual world is velvet shadows, candlelit skin, and architectural silhouettes. Every touchpoint feels like the inside of a luxury boutique at midnight: intimate, intentional, and commanding.
+
+## Brand Personality
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2px'}}>
+{personality.map((item, index) => (
+  <PersonalityCard key={index} trait={item.trait} desc={item.desc} />
+))}
+</div>
+<div className='audience'>
+    <div className='audience-title'>Audience</div>
+    <div className='audience-body'>
+      Women 25–45 who know exactly what they want. They buy lingerie for themselves first. They appreciate craft. They are not impressed by pink and bows. They respond to confidence, restraint, and quality.
+    </div>
+</div>
+
+
+
+<style>
+{`.card {
+background-color: #220817;
+padding: 28px 24px;
+border-bottom: 2px solid #8e1b2a;
+
+}
+
+.card-title {
+ font-family: 'Coromant Garamond', serif;
+ font-size: 22px;
+ color: #e8d6c0;
+ margin-bottom: 8px;
+ text-align: center;
+}
+
+.card-body {
+font-family: 'DM Sans', sans-serif;
+font-size: 13px;
+color: #a79d9a;
+font-weight: 300;
+line-height: 1.5;
+text-align: center;
+}
+
+.audience{
+margin-top: 2px;
+background-color: #3a0712;
+padding: 32px 36px;
+display: grid;
+grid-template-columns: 120px 1fr;
+gap: 32px;
+align-items: center;
+color: white;
+}
+
+.audience-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: #65111f;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.audience-body {
+font-family: 'DM Sans', sans-serif;
+font-size: 14px;
+color: white;
+font-weight: 300;
+line-height: 1.6;
+margin: 0;
+}
+`}
+</style>
+    
